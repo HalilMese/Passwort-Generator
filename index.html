@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Password Generator | Halil-Ibrahim Mese
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+HIM.
+</div>
+
+<ul>
+
+<li>
+<a href="#">
+Home
+</a>
+</li>
+
+<li>
+<a href="#generator">
+Generator
+</a>
+</li>
+
+<li>
+<a href="https://github.com/HalilMese"
+target="_blank">
+
+GitHub
+
+</a>
+</li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>
+
+Password
+<span>Generator</span>
+
+</h1>
+
+<p class="subtitle">
+
+Sicherer Passwort Generator
+mit HTML, CSS & JavaScript.
+
+</p>
+
+</section>
+
+<section
+class="generator"
+id="generator">
+
+<div class="generator-box">
+
+<input
+type="text"
+id="password"
+readonly>
+
+<button
+onclick="generatePassword()">
+
+Generate Password 🔐
+
+</button>
+
+<button
+class="copy-btn"
+onclick="copyPassword()">
+
+Copy Password 📋
+
+</button>
+
+<div class="options">
+
+<label>
+
+<input
+type="checkbox"
+id="numbers"
+checked>
+
+ Zahlen
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="symbols"
+checked>
+
+ Sonderzeichen
+
+</label>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Halil-Ibrahim Mese
+<br><br>
+
+Built with HTML, CSS & JavaScript
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
